@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Calcule seu IMC, entenda o resultado e veja orientações sobre alimentação e movimento.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=PT+Serif:wght@400;700&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="imc.css">
+
+    <title>Vitalis | Calculadora IMC</title>
+    <link rel="icon" href="./img/favicon.png?v=2" type="image/png" sizes="48x48">
+    <link rel="apple-touch-icon" href="./img/apple-touch-icon.png">
+</head>
+
+<body>
+
+    <!-- CABEÇALHO -->
+    <header class="site-header">
+
+        <div class="container header-container">
+
+            <!-- LOGO -->
+            <a href="index.html" class="logo">
+                <img src="./img/logo-vitalis.svg" alt="Vitalis">
+            </a>
+
+            <!-- NAVEGAÇÃO -->
+            <nav class="main-nav" id="menu-principal">
+
+                <ul>
+                    <li><a href="index.html">Início</a></li>
+                    <li><a href="exercicios.html">Exercícios</a></li>
+                    <li><a href="nutricao.html">Nutrição</a></li>
+                    <li><a href="imc.html" class="nav-cta" aria-current="page">Calculadora IMC</a></li>
+                </ul>
+
+            </nav>
+
+            <!-- BOTÃO MOBILE -->
+            <button
+                class="menu-toggle"
+                type="button"
+                aria-label="Abrir menu"
+                aria-expanded="false"
+                aria-controls="menu-principal">
+
+                <span></span>
+                <span></span>
+                <span></span>
+
+            </button>
+
+        </div>
+
+    </header>
+
+    <!-- CONTEÚDO PRINCIPAL -->
+    <main>
+
+        <!-- APRESENTAÇÃO E CALCULADORA -->
+        <section class="imc-principal">
+            <div class="imc-container">
+
+                <div class="imc-titulo">
+                    <span class="hero-etiqueta">Conheça um indicador de saúde</span>
+                    <h1>Calculadora de IMC</h1>
+                    <p>Descubra seu Índice de Massa Corporal e veja orientações para cuidar da alimentação e do movimento.</p>
+                </div>
+
+                <div class="imc-grid">
+
+                    <!-- FORMULÁRIO -->
+                    <form class="imc-card" id="form-imc" novalidate>
+                        <h2>Seus dados</h2>
+
+                        <div class="campo">
+                            <label for="idade">Idade (anos)</label>
+                            <input type="text" id="idade" inputmode="numeric" autocomplete="off" placeholder="Ex.: 35" aria-describedby="erro-idade">
+                            <small class="erro" id="erro-idade"></small>
+                        </div>
+
+                        <div class="campo-dupla">
+                            <div class="campo">
+                                <label for="peso">Peso (kg)</label>
+                                <input type="text" id="peso" inputmode="decimal" autocomplete="off" placeholder="Ex.: 70,5" aria-describedby="erro-peso">
+                                <small class="erro" id="erro-peso"></small>
+                            </div>
+
+                            <div class="campo">
+                                <label for="altura">Altura (cm)</label>
+                                <input type="text" id="altura" inputmode="decimal" autocomplete="off" placeholder="Ex.: 170" aria-describedby="erro-altura">
+                                <small class="erro" id="erro-altura"></small>
+                            </div>
+                        </div>
+
+                        <label class="campo-check">
+                            <input type="checkbox" id="gestante">
+                            <span>Estou grávida</span>
+                        </label>
+
+                        <div class="imc-botoes">
+                            <button type="submit" class="botao botao-principal">Calcular IMC</button>
+                            <button type="reset" class="botao botao-secundario">Limpar</button>
+                        </div>
+
+                        <p class="imc-privacidade">O cálculo é feito no seu navegador. Esta página não salva nem envia seus dados.</p>
+                        <noscript><p class="erro">Ative o JavaScript para usar a calculadora.</p></noscript>
+                    </form>
+
+                    <!-- RESULTADO -->
+                    <div class="imc-card imc-resultado" aria-live="polite">
+
+                        <div id="resultado-vazio">
+                            <h2>Seu resultado</h2>
+                            <p>Preencha os dados e clique em <strong>Calcular IMC</strong>.</p>
+                        </div>
+
+                        <div id="resultado-conteudo" hidden>
+                            <h2>Seu resultado</h2>
+                            <p class="resultado-numero" id="resultado-numero"></p>
+                            <p class="resultado-faixa" id="resultado-faixa"></p>
+
+                            <div class="escala" id="escala" aria-hidden="true">
+                                <div class="escala-barra" id="escala-barra"></div>
+                                <span class="escala-marcador" id="escala-marcador"></span>
+                            </div>
+
+                            <p id="resultado-texto"></p>
+                            <a href="#orientacoes" class="resultado-link" id="resultado-link">Ver orientações ↓</a>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ORIENTAÇÕES (aparecem depois do cálculo) -->
+        <section class="orientacoes" id="orientacoes" hidden>
+            <div class="imc-container">
+
+                <h2 class="imc-subtitulo">Orientações para você</h2>
+                <p class="imc-intro">Pontos de partida gerais, que não consideram todo o seu histórico de saúde.</p>
+
+                <div class="orientacoes-grid">
+
+                    <article class="orientacao-card">
+                        <h3>Alimentação</h3>
+                        <ul id="lista-alimentacao"></ul>
+                        <a href="nutricao.html" id="link-nutricao">Ir para Nutrição →</a>
+                    </article>
+
+                    <article class="orientacao-card">
+                        <h3>Movimento</h3>
+                        <ul id="lista-movimento"></ul>
+                        <a href="exercicios.html" id="link-exercicios">Ir para Exercícios →</a>
+                    </article>
+
+                    <article class="orientacao-card">
+                        <h3>Próximo passo</h3>
+                        <ul id="lista-cuidado"></ul>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ENTENDA O IMC -->
+        <section class="entenda">
+            <div class="imc-container">
+
+                <h2 class="imc-subtitulo">Entenda o IMC</h2>
+                <p class="imc-intro">O cálculo é o peso (kg) dividido pela altura (m) multiplicada por ela mesma.</p>
+
+                <div class="entenda-grid">
+
+                    <div class="tabela-card">
+                        <table>
+                            <caption>Adultos de 20 a 59 anos</caption>
+                            <thead>
+                                <tr><th scope="col">IMC</th><th scope="col">Classificação</th></tr>
+                            </thead>
+                            <tbody>
+                                <tr><td>Menor que 18,5</td><td>Abaixo do peso</td></tr>
+                                <tr><td>18,5 a 24,9</td><td>Peso adequado</td></tr>
+                                <tr><td>25,0 a 29,9</td><td>Sobrepeso</td></tr>
+                                <tr><td>30,0 a 34,9</td><td>Obesidade grau 1</td></tr>
+                                <tr><td>35,0 a 39,9</td><td>Obesidade grau 2</td></tr>
+                                <tr><td>40,0 ou mais</td><td>Obesidade grau 3</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <div class="tabela-card">
+                        <table>
+                            <caption>Pessoas com 60 anos ou mais</caption>
+                            <thead>
+                                <tr><th scope="col">IMC</th><th scope="col">Classificação</th></tr>
+                            </thead>
+                            <tbody>
+                                <tr><td>Menor que 22,0</td><td>Baixo peso</td></tr>
+                                <tr><td>22,0 a 27,0</td><td>Peso adequado</td></tr>
+                                <tr><td>Maior que 27,0</td><td>Sobrepeso</td></tr>
+                            </tbody>
+                        </table>
+                        <p>Menores de 20 anos precisam de uma avaliação por idade e sexo. Esta calculadora também não classifica gestantes.</p>
+                    </div>
+
+                </div>
+
+                <div class="limites">
+                    <h3>O que o IMC não mostra</h3>
+                    <p>Ele <strong>não mede massa muscular nem gordura corporal</strong>, e não mostra onde a gordura está distribuída. Uma pessoa com muitos músculos pode ter IMC alto sem excesso de gordura. Por isso, o resultado é uma triagem, e não um diagnóstico. Um profissional de saúde pode avaliar outras medidas, hábitos, exames e histórico.</p>
+                </div>
+
+                <p class="imc-fontes">
+                    Fonte: <a href="https://linhasdecuidado.saude.gov.br/portal/obesidade-no-adulto/definicao-obesidade-no-adulto/" target="_blank" rel="noopener noreferrer">Ministério da Saúde, Linhas de Cuidado: classificação e limitações do IMC</a>.
+                </p>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- RODAPÉ -->
+    <footer class="site-footer">
+
+        <!-- Linha de batimento cardíaco -->
+        <svg class="footer-pulso" viewBox="0 0 1200 80" preserveAspectRatio="none" aria-hidden="true">
+            <path pathLength="1" d="M0 40 H480 L505 40 L520 22 L545 68 L575 6 L600 58 L615 40 H1200"/>
+        </svg>
+
+        <div class="footer-container">
+
+            <div class="footer-marca">
+                <img src="./img/logo-vitalis-clara.svg" alt="Vitalis" width="200" height="68">
+                <p class="footer-frase">Cuide do seu corpo, acalme a sua mente. Um passo de cada vez.</p>
+            </div>
+
+            <nav class="footer-nav" aria-label="Links do rodapé">
+                <h2>Navegação</h2>
+                <ul>
+                    <li><a href="index.html">Início</a></li>
+                    <li><a href="exercicios.html">Exercícios</a></li>
+                    <li><a href="nutricao.html">Nutrição</a></li>
+                    <li><a href="imc.html">Calculadora IMC</a></li>
+                </ul>
+            </nav>
+
+            <div class="footer-autor">
+                <h2>Quem desenvolveu</h2>
+                <p>Projeto de portfólio criado por <strong>Jeferson Gomes</strong>.</p>
+                <div class="footer-redes">
+                    <a href="https://github.com/JefersonGT" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+                    <a href="https://www.linkedin.com/in/jefersongt/" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="footer-base">
+            <p class="footer-aviso">O conteúdo deste site é informativo e não substitui a orientação de um profissional de saúde.</p>
+
+            <div class="footer-final">
+                <p>© <span id="ano-atual">2026</span> Vitalis · Fotos: <a href="https://www.pexels.com/" target="_blank" rel="noopener noreferrer">Pexels</a></p>
+                <a href="#" class="footer-topo">Voltar ao topo <span aria-hidden="true">↑</span></a>
+            </div>
+        </div>
+
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="imc.js"></script>
+
+</body>
+
+</html>

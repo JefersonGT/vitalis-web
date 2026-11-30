@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Vitalis: informações, dicas e ferramentas para uma vida mais saudável.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=PT+Serif:wght@400;700&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+
+    <title>Vitalis | Vida saudável</title>
+    <link rel="icon" href="./img/favicon.png?v=2" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="./img/apple-touch-icon.png">
+</head>
+
+<body>
+
+    <!-- CABEÇALHO -->
+    <header class="site-header">
+
+        <div class="container header-container">
+
+            <!-- LOGO -->
+            <a href="index.html" class="logo">
+                <img src="./img/logo-vitalis.svg" alt="Vitalis">
+            </a>
+
+            <!-- NAVEGAÇÃO -->
+            <nav class="main-nav" id="menu-principal">
+
+                <ul>
+                    <li><a href="index.html" aria-current="page">Início</a></li>
+                    <li><a href="exercicios.html">Exercícios</a></li>
+                    <li><a href="nutricao.html">Nutrição</a></li>
+                    <li><a href="imc.html" class="nav-cta">Calculadora IMC</a></li>
+                </ul>
+
+            </nav>
+
+            <!-- BOTÃO MOBILE -->
+            <button
+                class="menu-toggle"
+                type="button"
+                aria-label="Abrir menu"
+                aria-expanded="false"
+                aria-controls="menu-principal">
+
+                <span></span>
+                <span></span>
+                <span></span>
+
+            </button>
+
+        </div>
+
+    </header>
+
+    <!-- CONTEÚDO PRINCIPAL -->
+    <main>
+
+        <!-- HERO -->
+        <section class="hero">
+            <div class="hero-container">
+
+                <div class="hero-conteudo">
+                    <span class="hero-etiqueta">Movimento é saúde</span>
+
+                    <h1>59% dos brasileiros se movimentam menos do que o recomendado</h1>
+
+                    <p class="hero-texto">
+                        Eles não atingem os 150 minutos semanais de atividade física
+                        recomendados pela OMS. Que tal começar a mudar isso hoje?
+                    </p>
+
+                    <ul class="hero-dados">
+                        <li>
+                            <strong>35%</strong>
+                            dos adultos fazem menos de 30 minutos de atividade física por semana
+                        </li>
+                        <li>
+                            <strong>3º lugar</strong>
+                            do Brasil, entre 31 países, em adultos abaixo da recomendação
+                        </li>
+                    </ul>
+
+                    <div class="hero-botoes">
+                        <a href="exercicios.html" class="botao botao-principal">Comece a se movimentar</a>
+                        <a href="imc.html" class="botao botao-secundario">Calcular meu IMC</a>
+                    </div>
+
+                    <p class="hero-fonte">
+                        Fonte: Relatório de Preservação do Movimento 2026 (ASICS), via
+                        <a href="https://www.terra.com.br/vida-e-estilo/saude/59-dos-brasileiros-nao-atingem-meta-semanal-de-atividade-fisica-aponta-estudo,43b5bf5ae6a6372f86820f0aa4f297431amdo7dq.html"
+                           target="_blank" rel="noopener noreferrer">Terra</a>.
+                    </p>
+                </div>
+
+                <div class="hero-imagem">
+                    <img src="./img/hero.jpg" alt="Mulher com roupa de treino se alongando em barras de um parque">
+                </div>
+
+            </div>
+        </section>
+
+        <!-- DICAS -->
+        <section class="dicas" id="dicas">
+            <div class="dicas-container">
+
+                <h2>Pequenos hábitos, mais bem-estar</h2>
+                <p class="dicas-intro">Referências gerais para adultos cuidarem da saúde no dia a dia.</p>
+
+                <div class="dicas-grid">
+
+                    <article class="dica-card">
+                        <h3>Movimente-se</h3>
+                        <p>Faça pelo menos 150 minutos de atividade física moderada por semana, ou 75 minutos de atividade vigorosa. Se está parado, comece aos poucos.</p>
+                        <a href="https://repositorio.ufsc.br/bitstream/handle/123456789/269616/Guia%20de%20Atividade%20F%C3%ADsica%20para%20Popula%C3%A7%C3%A3o%20Brasileira%20(1).pdf?sequence=6" target="_blank" rel="noopener noreferrer">Fonte: Guia de Atividade Física (Ministério da Saúde)</a>
+                    </article>
+
+                    <article class="dica-card">
+                        <h3>Fortaleça os músculos</h3>
+                        <p>Para adultos, inclua atividades de fortalecimento muscular em pelo menos 2 dias por semana.</p>
+                        <a href="https://repositorio.ufsc.br/bitstream/handle/123456789/269616/Guia%20de%20Atividade%20F%C3%ADsica%20para%20Popula%C3%A7%C3%A3o%20Brasileira%20(1).pdf?sequence=6" target="_blank" rel="noopener noreferrer">Fonte: Guia de Atividade Física (Ministério da Saúde)</a>
+                    </article>
+
+                    <article class="dica-card">
+                        <h3>Prefira comida de verdade</h3>
+                        <p>Faça de alimentos in natura ou minimamente processados, como frutas, verduras, arroz e feijão, a base da alimentação.</p>
+                        <a href="https://bvsms.saude.gov.br/bvs/publicacoes/guia_alimentar_populacao_brasileira_2ed.pdf" target="_blank" rel="noopener noreferrer">Fonte: Guia Alimentar (Ministério da Saúde)</a>
+                    </article>
+
+                    <article class="dica-card">
+                        <h3>Durma bem</h3>
+                        <p>Adultos costumam precisar de cerca de 7 a 8 horas de sono, mas isso varia. Procure dormir e acordar em horários regulares.</p>
+                        <a href="https://www.gov.br/hubrasil/pt-br/hospitais-universitarios/regiao-nordeste/hu-ufma/saude/area-do-paciente/cartinha_do_sono.pdf" target="_blank" rel="noopener noreferrer">Fonte: Cartilha do Sono (HU-UFMA)</a>
+                    </article>
+
+                </div>
+
+                <p class="dicas-aviso">Estas informações são gerais e não substituem a orientação de um profissional de saúde.</p>
+
+            </div>
+        </section>
+
+        <!-- EXPLORE -->
+        <section class="explore">
+            <div class="explore-container">
+
+                <h2>Explore o Vitalis</h2>
+                <p class="secao-intro">Escolha por onde começar.</p>
+
+                <div class="explore-grid">
+
+                    <a href="exercicios.html" class="explore-card">
+                        <img src="./img/exercicios.jpg" alt="" loading="lazy">
+                        <div class="explore-texto">
+                            <h3>Exercícios</h3>
+                            <p>Conheça formas de colocar mais movimento na sua rotina.</p>
+                            <span class="explore-link">Ver exercícios →</span>
+                        </div>
+                    </a>
+
+                    <a href="nutricao.html" class="explore-card">
+                        <img src="./img/nutricao.jpg" alt="" loading="lazy">
+                        <div class="explore-texto">
+                            <h3>Nutrição</h3>
+                            <p>Descubra ideias para uma alimentação mais equilibrada.</p>
+                            <span class="explore-link">Ver nutrição →</span>
+                        </div>
+                    </a>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- 3 PASSOS -->
+        <section class="passos">
+            <div class="passos-container">
+
+                <h2>Comece com 3 passos</h2>
+                <p class="secao-intro">Mudanças pequenas são um bom começo.</p>
+
+                <ol class="passos-lista">
+                    <li>
+                        <h3>Comece pequeno</h3>
+                        <p>Escolha uma atividade de que você goste, como uma caminhada curta.</p>
+                    </li>
+                    <li>
+                        <h3>Crie uma rotina</h3>
+                        <p>Reserve dias e horários que caibam na sua semana.</p>
+                    </li>
+                    <li>
+                        <h3>Evolua aos poucos</h3>
+                        <p>Aumente o tempo e a intensidade no seu ritmo.</p>
+                    </li>
+                </ol>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- RODAPÉ -->
+    <footer class="site-footer">
+
+        <!-- Linha de batimento cardíaco -->
+        <svg class="footer-pulso" viewBox="0 0 1200 80" preserveAspectRatio="none" aria-hidden="true">
+            <path pathLength="1" d="M0 40 H480 L505 40 L520 22 L545 68 L575 6 L600 58 L615 40 H1200"/>
+        </svg>
+
+        <div class="footer-container">
+
+            <div class="footer-marca">
+                <img src="./img/logo-vitalis-clara.svg" alt="Vitalis" width="200" height="68">
+                <p class="footer-frase">Cuide do seu corpo, acalme a sua mente. Um passo de cada vez.</p>
+            </div>
+
+            <nav class="footer-nav" aria-label="Links do rodapé">
+                <h2>Navegação</h2>
+                <ul>
+                    <li><a href="index.html">Início</a></li>
+                    <li><a href="exercicios.html">Exercícios</a></li>
+                    <li><a href="nutricao.html">Nutrição</a></li>
+                    <li><a href="imc.html">Calculadora IMC</a></li>
+                </ul>
+            </nav>
+
+            <div class="footer-autor">
+                <h2>Quem desenvolveu</h2>
+                <p>Projeto de portfólio criado por <strong>Jeferson Gomes</strong>.</p>
+                <div class="footer-redes">
+                    <a href="https://github.com/JefersonGT" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+                    <a href="https://www.linkedin.com/in/jefersongt/" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="footer-base">
+            <p class="footer-aviso">O conteúdo deste site é informativo e não substitui a orientação de um profissional de saúde.</p>
+
+            <div class="footer-final">
+                <p>© <span id="ano-atual">2026</span> Vitalis · Fotos: <a href="https://www.pexels.com/" target="_blank" rel="noopener noreferrer">Pexels</a></p>
+                <a href="#" class="footer-topo">Voltar ao topo <span aria-hidden="true">↑</span></a>
+            </div>
+        </div>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

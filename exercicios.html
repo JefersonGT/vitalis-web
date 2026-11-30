@@ -1,0 +1,588 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Ideias de exercícios com passo a passo, orientações de segurança e um planejador semanal.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=PT+Serif:wght@400;700&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="exercicios.css">
+
+    <title>Vitalis | Exercícios</title>
+    <link rel="icon" href="./img/favicon.png?v=2" type="image/png" sizes="48x48">
+    <link rel="apple-touch-icon" href="./img/apple-touch-icon.png">
+</head>
+
+<body>
+
+    <!-- CABEÇALHO -->
+    <header class="site-header">
+
+        <div class="container header-container">
+
+            <!-- LOGO -->
+            <a href="index.html" class="logo">
+                <img src="./img/logo-vitalis.svg" alt="Vitalis">
+            </a>
+
+            <!-- NAVEGAÇÃO -->
+            <nav class="main-nav" id="menu-principal">
+
+                <ul>
+                    <li><a href="index.html">Início</a></li>
+                    <li><a href="exercicios.html" aria-current="page">Exercícios</a></li>
+                    <li><a href="nutricao.html">Nutrição</a></li>
+                    <li><a href="imc.html" class="nav-cta">Calculadora IMC</a></li>
+                </ul>
+
+            </nav>
+
+            <!-- BOTÃO MOBILE -->
+            <button
+                class="menu-toggle"
+                type="button"
+                aria-label="Abrir menu"
+                aria-expanded="false"
+                aria-controls="menu-principal">
+
+                <span></span>
+                <span></span>
+                <span></span>
+
+            </button>
+
+        </div>
+
+    </header>
+
+    <!-- CONTEÚDO PRINCIPAL -->
+    <main>
+
+        <!-- APRESENTAÇÃO -->
+        <section class="ex-hero">
+            <div class="ex-container ex-hero-grid">
+                <div>
+                    <span class="hero-etiqueta">Seu ritmo, seu começo</span>
+                    <h1>Movimento que cabe na sua rotina</h1>
+                    <p>Explore ideias com passo a passo e organize sua semana. Cada minuto em movimento é um começo.</p>
+                    <div class="hero-botoes">
+                        <a href="#biblioteca" class="botao botao-principal">Ver exercícios</a>
+                        <a href="#planejador" class="botao botao-secundario">Montar minha semana</a>
+                    </div>
+                </div>
+                <div class="ex-hero-imagem">
+                    <img src="./img/exercicios.jpg" alt="Homem fazendo flexão em uma academia, acompanhado por uma mulher">
+                </div>
+            </div>
+        </section>
+
+        <!-- PERFIS (ligados à calculadora de IMC) -->
+        <section class="perfis" id="perfis">
+            <div class="ex-container">
+                <h2 class="ex-titulo">Por onde começar?</h2>
+                <p class="ex-intro">Se veio da calculadora, seu perfil já aparece selecionado. Se preferir, veja o guia geral.</p>
+
+                <div class="perfil-botoes" role="group" aria-label="Escolha um perfil">
+                    <button type="button" data-perfil="geral" aria-pressed="true">Geral</button>
+                    <button type="button" data-perfil="abaixo" aria-pressed="false">Abaixo do peso</button>
+                    <button type="button" data-perfil="adequado" aria-pressed="false">Peso adequado</button>
+                    <button type="button" data-perfil="sobrepeso" aria-pressed="false">Sobrepeso</button>
+                    <button type="button" data-perfil="obesidade" aria-pressed="false">Obesidade</button>
+                </div>
+
+                <div class="perfil-painel" aria-live="polite">
+                    <h3 id="perfil-titulo">Comece pelo que é possível</h3>
+                    <p id="perfil-texto">Escolha uma atividade de que goste, comece com pouco e aumente gradualmente.</p>
+                    <a href="nutricao.html" id="perfil-nutricao">Ver também Nutrição →</a>
+                </div>
+
+                <p class="ex-nota">O IMC, sozinho, não define qual exercício é indicado. Idade, saúde, experiência e limitações também contam. Com 60 anos ou mais, gravidez, doença, dor ou muito tempo sem atividade, procure orientação profissional.</p>
+            </div>
+        </section>
+
+        <!-- BIBLIOTECA -->
+        <section class="biblioteca" id="biblioteca">
+            <div class="ex-container">
+                <h2 class="ex-titulo">Biblioteca de exercícios</h2>
+                <p class="ex-intro">Filtre pelo tipo e toque em “Como fazer”.</p>
+
+                <div class="filtros" role="group" aria-label="Filtrar exercícios">
+                    <button type="button" data-filtro="todos" aria-pressed="true">Todos</button>
+                    <button type="button" data-filtro="aerobico" aria-pressed="false">Aeróbicos</button>
+                    <button type="button" data-filtro="forca" aria-pressed="false">Força</button>
+                    <button type="button" data-filtro="equilibrio" aria-pressed="false">Equilíbrio</button>
+                </div>
+                <p class="filtro-total" id="filtro-total" role="status">12 exercícios</p>
+
+                <div class="ex-grid">
+                    <article class="ex-card" data-id="caminhada" data-tipo="aerobico">
+                        <div class="ex-etiquetas">
+                            <span class="ex-tipo ex-tipo-aerobico">Aeróbico</span>
+                            <span class="ex-nivel">Para começar</span>
+                        </div>
+                        <span class="ex-sugerido" hidden>★ Ponto de partida sugerido</span>
+                        <h3>Caminhada</h3>
+                        <p>Simples de adaptar ao seu ritmo e à sua rotina.</p>
+                        <details>
+                            <summary>Como fazer</summary>
+                            <ol>
+                                    <li>Use um calçado confortável e escolha um trajeto seguro.</li>
+                                    <li>Comece devagar nos primeiros minutos.</li>
+                                    <li>Aumente o ritmo gradualmente, respeitando como você se sente.</li>
+                                    <li>Diminua o ritmo aos poucos antes de parar.</li>
+                            </ol>
+                            <p class="ex-dica"><strong>Dica:</strong> Se estiver começando, faça trajetos curtos.</p>
+                        </details>
+                    </article>
+
+                    <article class="ex-card" data-id="bicicleta" data-tipo="aerobico">
+                        <div class="ex-etiquetas">
+                            <span class="ex-tipo ex-tipo-aerobico">Aeróbico</span>
+                            <span class="ex-nivel">Para começar</span>
+                        </div>
+                        <span class="ex-sugerido" hidden>★ Ponto de partida sugerido</span>
+                        <h3>Bicicleta</h3>
+                        <p>Na rua, em local seguro, ou na bicicleta ergométrica.</p>
+                        <details>
+                            <summary>Como fazer</summary>
+                            <ol>
+                                    <li>Ajuste o banco para pedalar com conforto.</li>
+                                    <li>Comece com pouca resistência e em terreno plano.</li>
+                                    <li>Aumente o ritmo gradualmente.</li>
+                                    <li>Reduza a velocidade antes de encerrar.</li>
+                            </ol>
+                            <p class="ex-dica"><strong>Dica:</strong> Na rua, use capacete e respeite o trânsito.</p>
+                        </details>
+                    </article>
+
+                    <article class="ex-card" data-id="agua" data-tipo="aerobico">
+                        <div class="ex-etiquetas">
+                            <span class="ex-tipo ex-tipo-aerobico">Aeróbico</span>
+                            <span class="ex-nivel">Para começar</span>
+                        </div>
+                        <span class="ex-sugerido" hidden>★ Ponto de partida sugerido</span>
+                        <h3>Exercícios na água</h3>
+                        <p>Hidroginástica ou natação recreativa em um ritmo confortável.</p>
+                        <details>
+                            <summary>Como fazer</summary>
+                            <ol>
+                                    <li>Prefira um local com supervisão.</li>
+                                    <li>Comece caminhando na parte rasa.</li>
+                                    <li>Inclua movimentos de braços e pernas.</li>
+                                    <li>Saia da água se sentir cansaço excessivo ou mal-estar.</li>
+                            </ol>
+                            <p class="ex-dica"><strong>Dica:</strong> Se não sabe nadar, fique onde dá pé e com acompanhamento.</p>
+                        </details>
+                    </article>
+
+                    <article class="ex-card" data-id="danca" data-tipo="aerobico">
+                        <div class="ex-etiquetas">
+                            <span class="ex-tipo ex-tipo-aerobico">Aeróbico</span>
+                            <span class="ex-nivel">Para começar</span>
+                        </div>
+                        <span class="ex-sugerido" hidden>★ Ponto de partida sugerido</span>
+                        <h3>Dança</h3>
+                        <p>Uma forma divertida de se movimentar, em casa ou em grupo.</p>
+                        <details>
+                            <summary>Como fazer</summary>
+                            <ol>
+                                    <li>Libere o espaço e evite pisos escorregadios.</li>
+                                    <li>Comece com músicas calmas e passos simples.</li>
+                                    <li>Aumente a energia conforme se sentir confortável.</li>
+                                    <li>Termine com um ritmo mais lento.</li>
+                            </ol>
+                            <p class="ex-dica"><strong>Dica:</strong> Escolha músicas de que você gosta.</p>
+                        </details>
+                    </article>
+
+                    <article class="ex-card" data-id="sentar" data-tipo="forca">
+                        <div class="ex-etiquetas">
+                            <span class="ex-tipo ex-tipo-forca">Força</span>
+                            <span class="ex-nivel">Para começar</span>
+                        </div>
+                        <span class="ex-sugerido" hidden>★ Ponto de partida sugerido</span>
+                        <h3>Sentar e levantar</h3>
+                        <p>Trabalha as pernas usando uma cadeira firme.</p>
+                        <details>
+                            <summary>Como fazer</summary>
+                            <ol>
+                                    <li>Sente na parte da frente do assento, com os pés afastados na largura do quadril.</li>
+                                    <li>Incline um pouco o tronco à frente.</li>
+                                    <li>Levante usando a força das pernas, olhando para a frente.</li>
+                                    <li>Sente devagar. Se precisar, apoie-se levemente com as mãos.</li>
+                            </ol>
+                            <p class="ex-dica"><strong>Dica:</strong> Comece com até 5 repetições lentas. Use uma cadeira sem rodinhas.</p>
+                        </details>
+                    </article>
+
+                    <article class="ex-card" data-id="parede" data-tipo="forca">
+                        <div class="ex-etiquetas">
+                            <span class="ex-tipo ex-tipo-forca">Força</span>
+                            <span class="ex-nivel">Para começar</span>
+                        </div>
+                        <span class="ex-sugerido" hidden>★ Ponto de partida sugerido</span>
+                        <h3>Flexão na parede</h3>
+                        <p>Trabalha peito e braços, com menos carga que a flexão no chão.</p>
+                        <details>
+                            <summary>Como fazer</summary>
+                            <ol>
+                                    <li>Fique a um braço de distância da parede.</li>
+                                    <li>Apoie as mãos na altura do peito.</li>
+                                    <li>Com as costas retas, dobre os cotovelos e aproxime o peito da parede.</li>
+                                    <li>Empurre até voltar à posição inicial.</li>
+                            </ol>
+                            <p class="ex-dica"><strong>Dica:</strong> Comece com 5 repetições e avance no seu ritmo.</p>
+                        </details>
+                    </article>
+
+                    <article class="ex-card" data-id="miniagachamento" data-tipo="forca">
+                        <div class="ex-etiquetas">
+                            <span class="ex-tipo ex-tipo-forca">Força</span>
+                            <span class="ex-nivel">Para começar</span>
+                        </div>
+                        <span class="ex-sugerido" hidden>★ Ponto de partida sugerido</span>
+                        <h3>Mini agachamento</h3>
+                        <p>Fortalece as pernas em um movimento curto e com apoio.</p>
+                        <details>
+                            <summary>Como fazer</summary>
+                            <ol>
+                                    <li>Fique atrás de uma cadeira firme, segurando no encosto.</li>
+                                    <li>Afaste os pés na largura do quadril.</li>
+                                    <li>Dobre um pouco os joelhos, apontados para a frente, com as costas retas.</li>
+                                    <li>Suba devagar, contraindo os glúteos.</li>
+                            </ol>
+                            <p class="ex-dica"><strong>Dica:</strong> Comece com até 5 repetições, sem forçar a descida.</p>
+                        </details>
+                    </article>
+
+                    <article class="ex-card" data-id="biceps" data-tipo="forca">
+                        <div class="ex-etiquetas">
+                            <span class="ex-tipo ex-tipo-forca">Força</span>
+                            <span class="ex-nivel">Para começar</span>
+                        </div>
+                        <span class="ex-sugerido" hidden>★ Ponto de partida sugerido</span>
+                        <h3>Rosca de braços</h3>
+                        <p>Trabalha os braços com pesos leves ou garrafas com água.</p>
+                        <details>
+                            <summary>Como fazer</summary>
+                            <ol>
+                                    <li>Fique em pé ou sente, com os braços ao lado do corpo.</li>
+                                    <li>Segure um peso leve em cada mão.</li>
+                                    <li>Dobre os cotovelos, levando os pesos em direção aos ombros.</li>
+                                    <li>Abaixe devagar.</li>
+                            </ol>
+                            <p class="ex-dica"><strong>Dica:</strong> Confira se as garrafas estão bem fechadas e firmes nas mãos.</p>
+                        </details>
+                    </article>
+
+                    <article class="ex-card" data-id="panturrilha" data-tipo="forca">
+                        <div class="ex-etiquetas">
+                            <span class="ex-tipo ex-tipo-forca">Força</span>
+                            <span class="ex-nivel">Para começar</span>
+                        </div>
+                        <span class="ex-sugerido" hidden>★ Ponto de partida sugerido</span>
+                        <h3>Elevação de calcanhares</h3>
+                        <p>Fortalece as panturrilhas com o apoio de uma cadeira.</p>
+                        <details>
+                            <summary>Como fazer</summary>
+                            <ol>
+                                    <li>Segure no encosto de uma cadeira firme.</li>
+                                    <li>Mantenha os pés apoiados no chão.</li>
+                                    <li>Eleve os calcanhares devagar, até onde for confortável.</li>
+                                    <li>Desça com controle.</li>
+                            </ol>
+                            <p class="ex-dica"><strong>Dica:</strong> Comece com até 5 repetições.</p>
+                        </details>
+                    </article>
+
+                    <article class="ex-card" data-id="umape" data-tipo="equilibrio">
+                        <div class="ex-etiquetas">
+                            <span class="ex-tipo ex-tipo-equilibrio">Equilíbrio</span>
+                            <span class="ex-nivel">Com apoio</span>
+                        </div>
+                        <span class="ex-sugerido" hidden>★ Ponto de partida sugerido</span>
+                        <h3>Apoio em um pé</h3>
+                        <p>Treina o equilíbrio perto de uma parede.</p>
+                        <details>
+                            <summary>Como fazer</summary>
+                            <ol>
+                                    <li>Fique de frente para a parede, tocando-a com as pontas dos dedos.</li>
+                                    <li>Levante um pé, mantendo o quadril nivelado.</li>
+                                    <li>Dobre levemente o joelho da perna de apoio.</li>
+                                    <li>Sustente de 5 a 10 segundos e troque de lado.</li>
+                            </ol>
+                            <p class="ex-dica"><strong>Dica:</strong> Faça até 3 vezes de cada lado, sempre com apoio por perto.</p>
+                        </details>
+                    </article>
+
+                    <article class="ex-card" data-id="calcanhar" data-tipo="equilibrio">
+                        <div class="ex-etiquetas">
+                            <span class="ex-tipo ex-tipo-equilibrio">Equilíbrio</span>
+                            <span class="ex-nivel">Requer atenção</span>
+                        </div>
+                        <span class="ex-sugerido" hidden>★ Ponto de partida sugerido</span>
+                        <h3>Caminhada em linha</h3>
+                        <p>Passos com o calcanhar à frente da ponta do outro pé.</p>
+                        <details>
+                            <summary>Como fazer</summary>
+                            <ol>
+                                    <li>Fique ao lado de uma parede.</li>
+                                    <li>Coloque um calcanhar logo à frente da ponta do outro pé.</li>
+                                    <li>Repita com o outro pé, olhando para a frente.</li>
+                                    <li>Tente dar pelo menos 5 passos.</li>
+                            </ol>
+                            <p class="ex-dica"><strong>Dica:</strong> Use a parede como apoio enquanto precisar.</p>
+                        </details>
+                    </article>
+
+                    <article class="ex-card" data-id="lateral" data-tipo="equilibrio">
+                        <div class="ex-etiquetas">
+                            <span class="ex-tipo ex-tipo-equilibrio">Equilíbrio</span>
+                            <span class="ex-nivel">Com apoio</span>
+                        </div>
+                        <span class="ex-sugerido" hidden>★ Ponto de partida sugerido</span>
+                        <h3>Passos laterais</h3>
+                        <p>Movimento para os lados que ajuda na estabilidade.</p>
+                        <details>
+                            <summary>Como fazer</summary>
+                            <ol>
+                                    <li>Fique com os pés juntos e os joelhos levemente dobrados.</li>
+                                    <li>Dê um passo para o lado.</li>
+                                    <li>Aproxime o outro pé, mantendo o quadril nivelado.</li>
+                                    <li>Faça até 10 passos para cada lado.</li>
+                            </ol>
+                            <p class="ex-dica"><strong>Dica:</strong> Deixe o caminho livre e fique perto de um apoio.</p>
+                        </details>
+                    </article>
+
+                </div>
+
+                <p class="ex-fontes">Passo a passo de força e equilíbrio adaptado do NHS, serviço de saúde do Reino Unido (única referência em inglês):
+                    <a href="https://www.nhs.uk/live-well/exercise/strength-exercises/" target="_blank" rel="noopener noreferrer">força</a> e
+                    <a href="https://www.nhs.uk/live-well/exercise/balance-exercises/" target="_blank" rel="noopener noreferrer">equilíbrio</a>.
+                </p>
+            </div>
+        </section>
+
+        <!-- INTENSIDADE -->
+        <section class="intensidade">
+            <div class="ex-container">
+                <h2 class="ex-titulo">Como perceber a intensidade</h2>
+                <p class="ex-intro">O teste da fala é uma referência simples.</p>
+                <div class="intensidade-grid">
+                    <article>
+                        <h3>Moderada</h3>
+                        <p><strong>Você conversa com dificuldade e não consegue cantar.</strong> O esforço varia de pessoa para pessoa.</p>
+                    </article>
+                    <article>
+                        <h3>Intensa</h3>
+                        <p><strong>Você não consegue nem conversar.</strong> Nesta referência, é a intensidade chamada de vigorosa. Não é preciso começar por aqui.</p>
+                    </article>
+                </div>
+                <p class="ex-fontes"><a href="https://repositorio.ufsc.br/bitstream/handle/123456789/269616/Guia%20de%20Atividade%20F%C3%ADsica%20para%20Popula%C3%A7%C3%A3o%20Brasileira%20(1).pdf?sequence=6" target="_blank" rel="noopener noreferrer">Fonte: Guia de Atividade Física para a População Brasileira (Ministério da Saúde)</a></p>
+            </div>
+        </section>
+
+        <!-- PLANEJADOR -->
+        <section class="planejador" id="planejador">
+            <div class="ex-container">
+                <h2 class="ex-titulo">Minha semana em movimento</h2>
+                <p class="ex-intro">Planeje ou registre suas atividades. Os dados ficam somente neste navegador.</p>
+
+                <div class="planejador-grid">
+                    <form class="semana" id="form-semana">
+                        <fieldset class="dia" data-dia="seg">
+                            <legend>Segunda</legend>
+                            <label>Moderada (min)
+                                <input type="number" class="min-moderada" min="0" max="600" step="1" inputmode="numeric" placeholder="0">
+                            </label>
+                            <label>Intensa (min)
+                                <input type="number" class="min-intensa" min="0" max="600" step="1" inputmode="numeric" placeholder="0">
+                            </label>
+                            <label class="dia-forca">
+                                <input type="checkbox" class="fez-forca"> Força
+                            </label>
+                        </fieldset>
+
+                        <fieldset class="dia" data-dia="ter">
+                            <legend>Terça</legend>
+                            <label>Moderada (min)
+                                <input type="number" class="min-moderada" min="0" max="600" step="1" inputmode="numeric" placeholder="0">
+                            </label>
+                            <label>Intensa (min)
+                                <input type="number" class="min-intensa" min="0" max="600" step="1" inputmode="numeric" placeholder="0">
+                            </label>
+                            <label class="dia-forca">
+                                <input type="checkbox" class="fez-forca"> Força
+                            </label>
+                        </fieldset>
+
+                        <fieldset class="dia" data-dia="qua">
+                            <legend>Quarta</legend>
+                            <label>Moderada (min)
+                                <input type="number" class="min-moderada" min="0" max="600" step="1" inputmode="numeric" placeholder="0">
+                            </label>
+                            <label>Intensa (min)
+                                <input type="number" class="min-intensa" min="0" max="600" step="1" inputmode="numeric" placeholder="0">
+                            </label>
+                            <label class="dia-forca">
+                                <input type="checkbox" class="fez-forca"> Força
+                            </label>
+                        </fieldset>
+
+                        <fieldset class="dia" data-dia="qui">
+                            <legend>Quinta</legend>
+                            <label>Moderada (min)
+                                <input type="number" class="min-moderada" min="0" max="600" step="1" inputmode="numeric" placeholder="0">
+                            </label>
+                            <label>Intensa (min)
+                                <input type="number" class="min-intensa" min="0" max="600" step="1" inputmode="numeric" placeholder="0">
+                            </label>
+                            <label class="dia-forca">
+                                <input type="checkbox" class="fez-forca"> Força
+                            </label>
+                        </fieldset>
+
+                        <fieldset class="dia" data-dia="sex">
+                            <legend>Sexta</legend>
+                            <label>Moderada (min)
+                                <input type="number" class="min-moderada" min="0" max="600" step="1" inputmode="numeric" placeholder="0">
+                            </label>
+                            <label>Intensa (min)
+                                <input type="number" class="min-intensa" min="0" max="600" step="1" inputmode="numeric" placeholder="0">
+                            </label>
+                            <label class="dia-forca">
+                                <input type="checkbox" class="fez-forca"> Força
+                            </label>
+                        </fieldset>
+
+                        <fieldset class="dia" data-dia="sab">
+                            <legend>Sábado</legend>
+                            <label>Moderada (min)
+                                <input type="number" class="min-moderada" min="0" max="600" step="1" inputmode="numeric" placeholder="0">
+                            </label>
+                            <label>Intensa (min)
+                                <input type="number" class="min-intensa" min="0" max="600" step="1" inputmode="numeric" placeholder="0">
+                            </label>
+                            <label class="dia-forca">
+                                <input type="checkbox" class="fez-forca"> Força
+                            </label>
+                        </fieldset>
+
+                        <fieldset class="dia" data-dia="dom">
+                            <legend>Domingo</legend>
+                            <label>Moderada (min)
+                                <input type="number" class="min-moderada" min="0" max="600" step="1" inputmode="numeric" placeholder="0">
+                            </label>
+                            <label>Intensa (min)
+                                <input type="number" class="min-intensa" min="0" max="600" step="1" inputmode="numeric" placeholder="0">
+                            </label>
+                            <label class="dia-forca">
+                                <input type="checkbox" class="fez-forca"> Força
+                            </label>
+                        </fieldset>
+
+                    </form>
+
+                    <aside class="resumo">
+                        <h3>Resumo</h3>
+                        <div class="anel" id="anel" aria-hidden="true">
+                            <div><strong id="total-minutos">0</strong><span>de 150 min</span></div>
+                        </div>
+                        <p class="resumo-forca">Dias de força: <strong id="total-forca">0</strong></p>
+                        <p class="resumo-meta">Referência: pelo menos 2</p>
+                        <p id="mensagem-semana" role="status">Todo movimento conta. Comece como for possível.</p>
+                        <p class="resumo-aviso" id="aviso-salvar" hidden>Não foi possível salvar neste navegador.</p>
+                        <button type="button" id="limpar-semana">Limpar semana</button>
+                    </aside>
+                </div>
+
+                <p class="ex-nota">As referências são para adultos e não são uma meta obrigatória para começar. No total, cada minuto intenso conta como 2 moderados. A força é contada separadamente. Para pessoas idosas, o Guia inclui fortalecimento e equilíbrio de 2 a 3 vezes por semana, em dias alternados.</p>
+                <p class="ex-fontes">Fonte: <a href="https://repositorio.ufsc.br/bitstream/handle/123456789/269616/Guia%20de%20Atividade%20F%C3%ADsica%20para%20Popula%C3%A7%C3%A3o%20Brasileira%20(1).pdf?sequence=6" target="_blank" rel="noopener noreferrer">Guia de Atividade Física para a População Brasileira (Ministério da Saúde)</a>.</p>
+            </div>
+        </section>
+
+        <!-- SEGURANÇA -->
+        <section class="seguranca">
+            <div class="ex-container">
+                <h2 class="ex-titulo">Cuide-se durante o exercício</h2>
+                <div class="seguranca-grid">
+                    <article>
+                        <h3>Antes e durante</h3>
+                        <ul>
+                            <li>Comece e termine em ritmo leve.</li>
+                            <li>Use roupas confortáveis e tenha água por perto.</li>
+                            <li>Prepare um espaço livre e um apoio firme.</li>
+                            <li>Não force um movimento que cause dor.</li>
+                        </ul>
+                    </article>
+                    <article class="alerta">
+                        <h3>Pare e fique atento</h3>
+                        <p>Interrompa a atividade se sentir náusea, dor, tontura ou suor excessivo, e procure um profissional de saúde.</p>
+                        <p><strong>Emergência: ligue 192 (SAMU)</strong> se houver dor ou aperto no peito, que pode se espalhar para costas, rosto ou braço, falta de ar, suor frio, palidez, sensação de desmaio ou desmaio. Batimentos irregulares com esses sinais também pedem socorro.</p>
+                    </article>
+                </div>
+                <p class="ex-nota">Em idosos e pessoas com diabetes, o infarto pode não ter sinais típicos. Mal-estar súbito merece atenção.</p>
+                <p class="ex-fontes">Fontes: <a href="https://repositorio.ufsc.br/bitstream/handle/123456789/269616/Guia%20de%20Atividade%20F%C3%ADsica%20para%20Popula%C3%A7%C3%A3o%20Brasileira%20(1).pdf?sequence=6" target="_blank" rel="noopener noreferrer">Guia de Atividade Física</a> e <a href="https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/i/infarto/infarto" target="_blank" rel="noopener noreferrer">Ministério da Saúde: infarto</a>.</p>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- RODAPÉ -->
+    <footer class="site-footer">
+
+        <!-- Linha de batimento cardíaco -->
+        <svg class="footer-pulso" viewBox="0 0 1200 80" preserveAspectRatio="none" aria-hidden="true">
+            <path pathLength="1" d="M0 40 H480 L505 40 L520 22 L545 68 L575 6 L600 58 L615 40 H1200"/>
+        </svg>
+
+        <div class="footer-container">
+
+            <div class="footer-marca">
+                <img src="./img/logo-vitalis-clara.svg" alt="Vitalis" width="200" height="68">
+                <p class="footer-frase">Cuide do seu corpo, acalme a sua mente. Um passo de cada vez.</p>
+            </div>
+
+            <nav class="footer-nav" aria-label="Links do rodapé">
+                <h2>Navegação</h2>
+                <ul>
+                    <li><a href="index.html">Início</a></li>
+                    <li><a href="exercicios.html">Exercícios</a></li>
+                    <li><a href="nutricao.html">Nutrição</a></li>
+                    <li><a href="imc.html">Calculadora IMC</a></li>
+                </ul>
+            </nav>
+
+            <div class="footer-autor">
+                <h2>Quem desenvolveu</h2>
+                <p>Projeto de portfólio criado por <strong>Jeferson Gomes</strong>.</p>
+                <div class="footer-redes">
+                    <a href="https://github.com/JefersonGT" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+                    <a href="https://www.linkedin.com/in/jefersongt/" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="footer-base">
+            <p class="footer-aviso">O conteúdo deste site é informativo e não substitui a orientação de um profissional de saúde.</p>
+
+            <div class="footer-final">
+                <p>© <span id="ano-atual">2026</span> Vitalis · Fotos: <a href="https://www.pexels.com/" target="_blank" rel="noopener noreferrer">Pexels</a></p>
+                <a href="#" class="footer-topo">Voltar ao topo <span aria-hidden="true">↑</span></a>
+            </div>
+        </div>
+
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="exercicios.js"></script>
+
+</body>
+
+</html>

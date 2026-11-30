@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Alimentação saudável com comida brasileira, baseada no Guia Alimentar para a População Brasileira.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=PT+Serif:wght@400;700&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="nutricao.css">
+
+    <title>Vitalis | Nutrição</title>
+    <link rel="icon" href="./img/favicon.png?v=2" type="image/png" sizes="48x48">
+    <link rel="apple-touch-icon" href="./img/apple-touch-icon.png">
+</head>
+
+<body>
+
+    <!-- CABEÇALHO -->
+    <header class="site-header">
+
+        <div class="container header-container">
+
+            <!-- LOGO -->
+            <a href="index.html" class="logo">
+                <img src="./img/logo-vitalis.svg" alt="Vitalis">
+            </a>
+
+            <!-- NAVEGAÇÃO -->
+            <nav class="main-nav" id="menu-principal">
+
+                <ul>
+                    <li><a href="index.html">Início</a></li>
+                    <li><a href="exercicios.html">Exercícios</a></li>
+                    <li><a href="nutricao.html" aria-current="page">Nutrição</a></li>
+                    <li><a href="imc.html" class="nav-cta">Calculadora IMC</a></li>
+                </ul>
+
+            </nav>
+
+            <!-- BOTÃO MOBILE -->
+            <button
+                class="menu-toggle"
+                type="button"
+                aria-label="Abrir menu"
+                aria-expanded="false"
+                aria-controls="menu-principal">
+
+                <span></span>
+                <span></span>
+                <span></span>
+
+            </button>
+
+        </div>
+
+    </header>
+
+    <!-- CONTEÚDO PRINCIPAL -->
+    <main>
+
+        <!-- APRESENTAÇÃO -->
+        <section class="nut-hero">
+            <div class="nut-container nut-hero-grid">
+                <div>
+                    <span class="hero-etiqueta">Comida de verdade</span>
+                    <h1>Alimentação com o sabor do Brasil</h1>
+                    <p>Do arroz com feijão às frutas da estação: conheça orientações do Guia Alimentar para a População Brasileira.</p>
+                    <div class="hero-botoes">
+                        <a href="#prato" class="botao botao-principal">Montar meu prato</a>
+                        <a href="#alimentos" class="botao botao-secundario">Entender os alimentos</a>
+                    </div>
+                </div>
+                <div class="nut-hero-imagem">
+                    <img src="./img/nutricao.jpg" alt="Mãos cortando alface ao lado de tigelas com salada e tomate">
+                </div>
+            </div>
+        </section>
+
+        <!-- PERFIS (ligados à calculadora de IMC) -->
+        <section class="perfis" id="perfis">
+            <div class="nut-container">
+                <h2 class="nut-titulo">Seu ponto de partida</h2>
+                <p class="nut-intro">Se veio da calculadora ou da página de Exercícios, o perfil escolhido aparece aqui.</p>
+
+                <div class="perfil-botoes" role="group" aria-label="Escolha um perfil">
+                    <button type="button" data-perfil="geral" aria-pressed="true">Geral</button>
+                    <button type="button" data-perfil="abaixo" aria-pressed="false">Abaixo do peso</button>
+                    <button type="button" data-perfil="adequado" aria-pressed="false">Peso adequado</button>
+                    <button type="button" data-perfil="sobrepeso" aria-pressed="false">Sobrepeso</button>
+                    <button type="button" data-perfil="obesidade" aria-pressed="false">Obesidade</button>
+                </div>
+
+                <div class="perfil-painel" aria-live="polite">
+                    <h3 id="perfil-titulo">Comece pela comida de verdade</h3>
+                    <ul id="perfil-lista">
+                        <li>Faça dos alimentos in natura ou minimamente processados a base das refeições.</li>
+                        <li>Varie os alimentos, respeitando sua cultura, sua região e seu orçamento.</li>
+                        <li>Faça mudanças que caibam na sua rotina.</li>
+                    </ul>
+                    <div class="perfil-links">
+                        <a href="exercicios.html" id="perfil-exercicios">Ver Exercícios →</a>
+                        <a href="imc.html">Calcular IMC →</a>
+                    </div>
+                </div>
+
+                <p class="nut-nota">Estas orientações não são uma dieta individual. O IMC, sozinho, não define o que ou quanto comer.</p>
+            </div>
+        </section>
+
+        <!-- TIPOS DE ALIMENTOS -->
+        <section class="alimentos" id="alimentos">
+            <div class="nut-container">
+                <h2 class="nut-titulo">Conheça o que vai à mesa</h2>
+                <p class="nut-intro">O Guia observa o tipo de processamento dos alimentos.</p>
+                <div class="tipos-grid">
+                    <article class="tipo-card tipo-natura">
+                        <span class="tipo-acao">Faça deles a base</span>
+                        <h3>In natura ou minimamente processados</h3>
+                        <p>Vêm da natureza sem mudanças ou passam por processos simples, como limpeza, secagem, moagem ou pasteurização.</p>
+                        <p class="tipo-exemplos"><strong>Exemplos:</strong> Frutas, verduras, arroz, feijão, mandioca, ovos, carnes e leite.</p>
+                    </article>
+                    <article class="tipo-card tipo-ingredientes">
+                        <span class="tipo-acao">Use em pequenas quantidades</span>
+                        <h3>Óleos, gorduras, sal e açúcar</h3>
+                        <p>Servem para temperar e cozinhar, criando preparações variadas e saborosas.</p>
+                        <p class="tipo-exemplos"><strong>Exemplos:</strong> Óleo de soja, azeite, manteiga, sal e açúcar.</p>
+                    </article>
+                    <article class="tipo-card tipo-processados">
+                        <span class="tipo-acao">Limite o consumo</span>
+                        <h3>Processados</h3>
+                        <p>Em geral, são alimentos in natura com adição de sal, açúcar ou outro ingrediente culinário.</p>
+                        <p class="tipo-exemplos"><strong>Exemplos:</strong> Legumes em conserva, frutas em calda, queijos e pães simples.</p>
+                    </article>
+                    <article class="tipo-card tipo-ultra">
+                        <span class="tipo-acao">Evite</span>
+                        <h3>Ultraprocessados</h3>
+                        <p>Formulações industriais, geralmente com muitos ingredientes, incluindo aditivos e substâncias pouco usadas na cozinha.</p>
+                        <p class="tipo-exemplos"><strong>Exemplos:</strong> Refrigerantes, biscoitos recheados, salgadinhos e macarrão instantâneo.</p>
+                    </article>
+                </div>
+                <blockquote class="regra">
+                    <span>Regra de ouro</span>
+                    Prefira sempre alimentos in natura ou minimamente processados e preparações culinárias a alimentos ultraprocessados.
+                </blockquote>
+                <p class="nut-fontes">Fonte: <a href="https://bvsms.saude.gov.br/bvs/publicacoes/guia_alimentar_populacao_brasileira_2ed.pdf" target="_blank" rel="noopener noreferrer">Guia Alimentar para a População Brasileira (Ministério da Saúde)</a></p>
+            </div>
+        </section>
+
+        <!-- MONTE SEU PRATO -->
+        <section class="prato" id="prato">
+            <div class="nut-container">
+                <h2 class="nut-titulo">Monte um prato brasileiro</h2>
+                <p class="nut-intro">Escolha o que gosta para ter ideias de almoço ou jantar. Não há nota nem quantidade certa, e você não precisa marcar todos os grupos.</p>
+
+                <div class="prato-grid">
+                    <form id="form-prato">
+                        <fieldset data-grupo="Cereais e raízes">
+                            <legend>Cereais e raízes</legend>
+                            <div class="opcoes">
+                                <label><input type="checkbox" value="Arroz"><span>Arroz</span></label>
+                                <label><input type="checkbox" value="Mandioca"><span>Mandioca</span></label>
+                                <label><input type="checkbox" value="Batata-doce"><span>Batata-doce</span></label>
+                                <label><input type="checkbox" value="Cuscuz de milho"><span>Cuscuz de milho</span></label>
+                                <label><input type="checkbox" value="Inhame"><span>Inhame</span></label>
+                            </div>
+                        </fieldset>
+                        <fieldset data-grupo="Feijões e outras leguminosas">
+                            <legend>Feijões e outras leguminosas</legend>
+                            <div class="opcoes">
+                                <label><input type="checkbox" value="Feijão-carioca"><span>Feijão-carioca</span></label>
+                                <label><input type="checkbox" value="Feijão-preto"><span>Feijão-preto</span></label>
+                                <label><input type="checkbox" value="Lentilha"><span>Lentilha</span></label>
+                                <label><input type="checkbox" value="Grão-de-bico"><span>Grão-de-bico</span></label>
+                            </div>
+                        </fieldset>
+                        <fieldset data-grupo="Legumes e verduras">
+                            <legend>Legumes e verduras</legend>
+                            <div class="opcoes">
+                                <label><input type="checkbox" value="Alface"><span>Alface</span></label>
+                                <label><input type="checkbox" value="Couve"><span>Couve</span></label>
+                                <label><input type="checkbox" value="Tomate"><span>Tomate</span></label>
+                                <label><input type="checkbox" value="Abóbora"><span>Abóbora</span></label>
+                                <label><input type="checkbox" value="Cenoura"><span>Cenoura</span></label>
+                                <label><input type="checkbox" value="Quiabo"><span>Quiabo</span></label>
+                            </div>
+                        </fieldset>
+                        <fieldset data-grupo="Ovos e carnes">
+                            <legend>Ovos e carnes</legend>
+                            <div class="opcoes">
+                                <label><input type="checkbox" value="Ovo"><span>Ovo</span></label>
+                                <label><input type="checkbox" value="Frango"><span>Frango</span></label>
+                                <label><input type="checkbox" value="Peixe"><span>Peixe</span></label>
+                                <label><input type="checkbox" value="Carne bovina"><span>Carne bovina</span></label>
+                            </div>
+                        </fieldset>
+                        <fieldset data-grupo="Frutas">
+                            <legend>Frutas</legend>
+                            <div class="opcoes">
+                                <label><input type="checkbox" value="Banana"><span>Banana</span></label>
+                                <label><input type="checkbox" value="Laranja"><span>Laranja</span></label>
+                                <label><input type="checkbox" value="Mamão"><span>Mamão</span></label>
+                                <label><input type="checkbox" value="Manga"><span>Manga</span></label>
+                                <label><input type="checkbox" value="Abacaxi"><span>Abacaxi</span></label>
+                            </div>
+                        </fieldset>
+                    </form>
+
+                    <aside class="prato-resumo">
+                        <h3>Meu prato</h3>
+                        <p id="prato-mensagem" role="status">Escolha um alimento para começar.</p>
+                        <dl id="prato-lista"></dl>
+                        <div class="prato-botoes">
+                            <button type="button" id="sugerir-prato">Sugerir combinação</button>
+                            <button type="reset" form="form-prato">Limpar</button>
+                        </div>
+                    </aside>
+                </div>
+                <p class="nut-nota">Os alimentos são exemplos e podem ser trocados conforme sua região, cultura e preferências. Considere alergias, restrições e orientações de saúde, inclusive nas combinações sorteadas.</p>
+            </div>
+        </section>
+
+        <!-- IDEIAS DE REFEIÇÕES -->
+        <section class="refeicoes">
+            <div class="nut-container">
+                <h2 class="nut-titulo">Ideias para o dia a dia</h2>
+                <p class="nut-intro">Exemplos simples, sem cardápio obrigatório.</p>
+                <div class="refeicoes-grid">
+                    <article><h3>Café da manhã</h3><ul><li>Café com leite, cuscuz e fruta</li><li>Tapioca, leite e mamão</li><li>Leite, bolo de milho caseiro e banana</li></ul></article>
+                    <article><h3>Almoço</h3><ul><li>Arroz, feijão, frango e salada</li><li>Arroz, lentilha, abóbora e couve</li><li>Feijão, mandioca, peixe e legumes</li></ul></article>
+                    <article><h3>Jantar</h3><ul><li>Arroz, feijão, ovo e legumes</li><li>Sopa de legumes com feijão</li><li>Arroz, carne, verduras e uma fruta</li></ul></article>
+                </div>
+                <p class="nut-fontes">Combinações elaboradas para este projeto, inspiradas nos exemplos de refeições do Guia Alimentar.</p>
+            </div>
+        </section>
+
+        <!-- DESAFIO -->
+        <section class="desafio">
+            <div class="nut-container">
+                <h2 class="nut-titulo">Desafio: que alimento é esse?</h2>
+                <p class="nut-intro">Teste o que você aprendeu sobre os quatro grupos.</p>
+                <div class="quiz">
+                    <p id="quiz-progresso"></p>
+                    <h3 id="quiz-alimento" tabindex="-1"></h3>
+                    <div class="quiz-opcoes" id="quiz-opcoes">
+                        <button type="button" data-resposta="natura">In natura ou minimamente processado</button>
+                        <button type="button" data-resposta="ingredientes">Ingrediente culinário</button>
+                        <button type="button" data-resposta="processados">Processado</button>
+                        <button type="button" data-resposta="ultra">Ultraprocessado</button>
+                    </div>
+                    <p id="quiz-retorno" role="status"></p>
+                    <button type="button" id="quiz-proximo" hidden>Próximo →</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- 10 PASSOS -->
+        <section class="dez-passos">
+            <div class="nut-container">
+                <h2 class="nut-titulo">10 passos para comer melhor</h2>
+                <p class="nut-intro">Um resumo, em linguagem simples, dos dez passos do Guia.</p>
+                <ol class="dez-lista">
+                    <li><h3>Comida de verdade na base</h3><p>Faça dos alimentos in natura ou minimamente processados a base da alimentação.</p></li>
+                    <li><h3>Tempere com moderação</h3><p>Use óleos, gorduras, sal e açúcar em pequenas quantidades.</p></li>
+                    <li><h3>Limite os processados</h3><p>Consuma pouco, como ingrediente ou parte de refeições com alimentos in natura.</p></li>
+                    <li><h3>Evite ultraprocessados</h3><p>Atenção a biscoitos recheados, salgadinhos e macarrão instantâneo.</p></li>
+                    <li><h3>Coma com atenção</h3><p>Procure horários regulares, coma sem pressa e evite beliscar entre as refeições.</p></li>
+                    <li><h3>Cuide do ambiente</h3><p>Prefira lugares limpos e tranquilos, e coma em companhia quando puder.</p></li>
+                    <li><h3>Escolha onde comprar</h3><p>Prefira locais com variedade de alimentos in natura, como feiras.</p></li>
+                    <li><h3>Cozinhe e compartilhe</h3><p>Desenvolva e troque habilidades culinárias.</p></li>
+                    <li><h3>Planeje o seu tempo</h3><p>Organize-se para dar à alimentação o espaço que ela merece.</p></li>
+                    <li><h3>Questione a propaganda</h3><p>Tenha um olhar crítico sobre a publicidade de alimentos.</p></li>
+                </ol>
+                <p class="nut-fontes">Fonte: <a href="https://bvsms.saude.gov.br/bvs/publicacoes/guia_alimentar_populacao_brasileira_2ed.pdf" target="_blank" rel="noopener noreferrer">Guia Alimentar para a População Brasileira (Ministério da Saúde)</a></p>
+            </div>
+        </section>
+
+        <!-- ÁGUA E CUIDADOS -->
+        <section class="cuidados">
+            <div class="nut-container">
+                <div class="cuidados-grid">
+                    <article>
+                        <h2>Água, a bebida preferida</h2>
+                        <p>Prefira água para se hidratar. A necessidade varia conforme a pessoa, o clima e a atividade física. Tenha água potável por perto e fique atento à sede. Se um profissional limitou seus líquidos, siga essa orientação.</p>
+                    </article>
+                    <article>
+                        <h2>Quando buscar orientação</h2>
+                        <p>Gestação, amamentação, infância, diabetes, pressão alta, doença renal, alergias ou dificuldades na relação com a comida pedem cuidado individual. Procure a Unidade Básica de Saúde (UBS) ou um nutricionista.</p>
+                    </article>
+                </div>
+                <p class="nut-fontes">Fonte: <a href="https://bvsms.saude.gov.br/bvs/publicacoes/guia_alimentar_populacao_brasileira_2ed.pdf" target="_blank" rel="noopener noreferrer">Guia Alimentar para a População Brasileira (Ministério da Saúde)</a>. Orientações de cuidado individual redigidas para este projeto.</p>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- RODAPÉ -->
+    <footer class="site-footer">
+
+        <!-- Linha de batimento cardíaco -->
+        <svg class="footer-pulso" viewBox="0 0 1200 80" preserveAspectRatio="none" aria-hidden="true">
+            <path pathLength="1" d="M0 40 H480 L505 40 L520 22 L545 68 L575 6 L600 58 L615 40 H1200"/>
+        </svg>
+
+        <div class="footer-container">
+
+            <div class="footer-marca">
+                <img src="./img/logo-vitalis-clara.svg" alt="Vitalis" width="200" height="68">
+                <p class="footer-frase">Cuide do seu corpo, acalme a sua mente. Um passo de cada vez.</p>
+            </div>
+
+            <nav class="footer-nav" aria-label="Links do rodapé">
+                <h2>Navegação</h2>
+                <ul>
+                    <li><a href="index.html">Início</a></li>
+                    <li><a href="exercicios.html">Exercícios</a></li>
+                    <li><a href="nutricao.html">Nutrição</a></li>
+                    <li><a href="imc.html">Calculadora IMC</a></li>
+                </ul>
+            </nav>
+
+            <div class="footer-autor">
+                <h2>Quem desenvolveu</h2>
+                <p>Projeto de portfólio criado por <strong>Jeferson Gomes</strong>.</p>
+                <div class="footer-redes">
+                    <a href="https://github.com/JefersonGT" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+                    <a href="https://www.linkedin.com/in/jefersongt/" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="footer-base">
+            <p class="footer-aviso">O conteúdo deste site é informativo e não substitui a orientação de um profissional de saúde.</p>
+
+            <div class="footer-final">
+                <p>© <span id="ano-atual">2026</span> Vitalis · Fotos: <a href="https://www.pexels.com/" target="_blank" rel="noopener noreferrer">Pexels</a></p>
+                <a href="#" class="footer-topo">Voltar ao topo <span aria-hidden="true">↑</span></a>
+            </div>
+        </div>
+
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="nutricao.js"></script>
+
+</body>
+
+</html>
