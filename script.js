@@ -30,11 +30,15 @@ window.matchMedia('(min-width: 769px)').addEventListener('change', (evento) => {
 });
 
 // ===== MARCA A PÁGINA ATUAL NO MENU =====
-// Se o endereço terminar em "/", considera que é o index.html
-const paginaAtual = window.location.pathname.split('/').pop() || 'index.html';
+// Compara só o nome da página, com ou sem ".html".
+// O endereço "/" é considerado a página "index".
+const nomeDaPagina = (caminho) =>
+    caminho.split('/').pop().replace(/\.html$/, '') || 'index';
+
+const paginaAtual = nomeDaPagina(window.location.pathname);
 
 document.querySelectorAll('.main-nav a').forEach((link) => {
-    if (link.getAttribute('href') === paginaAtual) {
+    if (nomeDaPagina(link.getAttribute('href')) === paginaAtual) {
         link.setAttribute('aria-current', 'page');
     } else {
         link.removeAttribute('aria-current');
