@@ -32,20 +32,35 @@ Alguns recursos de JavaScript usados no projeto: manipulação do DOM, eventos, 
 📁 Estrutura do projeto
 text
 vitalis/
+
 ├── index.html
+
 ├── imc.html
+
 ├── exercicios.html
+
 ├── nutricao.html
-├── style.css          # estilos gerais, cabeçalho, rodapé e página inicial
+
+├── style.css   ----->          # estilos gerais, cabeçalho, rodapé e página inicial
+
 ├── imc.css
+
 ├── exercicios.css
+
 ├── nutricao.css
-├── script.js          # funções compartilhadas
+
+├── script.js      ----->  # funções compartilhadas
+
 ├── imc.js
+
 ├── exercicios.js
+
 ├── nutricao.js
-├── img/               # logos, ícones e fotos
+
+├── img/      ----->         # logos, ícones e fotos
+
 └── README.md
+
 🚀 Como executar
 Baixe ou clone este repositório.
 Abra a pasta no VS Code.
